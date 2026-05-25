@@ -1,0 +1,17 @@
+{
+  "name": "lab12-multimedios",
+  "version": "1.0.0",
+  "description": "Laboratorio de Web Components Modernos con Vitest y Happy-dom",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "happy-dom": "^15.7.4",
+    "vitest": "^2.1.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
