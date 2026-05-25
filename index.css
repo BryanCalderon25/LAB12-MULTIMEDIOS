@@ -1,0 +1,57 @@
+/*
+ * index.css – Estilos globales y reset para la aplicación.
+ * Sólo contiene reglas mínimas porque cada Web Component
+ * gestiona su propio CSS dentro del Shadow DOM.
+ *
+ * Se incluye un "reset" ligero y variables CSS globales
+ * que pueden ser consumidas dentro de los componentes via
+ * var(--nombre-variable).
+ */
+
+/* Reset básico */
+html, body, div, span, applet, object, iframe,
+ h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+ a, abbr, acronym, address, big, cite, code,
+ del, dfn, em, img, ins, kbd, q, s, samp,
+ small, strike, strong, sub, sup, tt, var,
+ b, u, i, center,
+ dl, dt, dd, ol, ul, li,
+ fieldset, form, label, legend,
+ table, caption, tbody, tfoot, thead, tr, th, td,
+ article, aside, canvas, details, embed,
+ figure, figcaption, footer, header, hgroup,
+ menu, nav, output, ruby, section, summary,
+ time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display‑role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+body { line-height: 1; background: #0a0a0a; color: #f0f0f0; font-family: 'Inter', sans-serif; }
+ol, ul { list-style: none; }
+blockquote, q { quotes: none; }
+blockquote:before, blockquote:after,
+q:before, q:after { content: ''; content: none; }
+table { border-collapse: collapse; border-spacing: 0; }
+
+/* Variables CSS globales – pueden ser sobrescritas por el usuario */
+:root {
+  --theme-color: #6c63ff;      /* color primario – gradientes */
+  --card-bg: rgba(255,255,255,0.08); /* fondo de tarjetas con glassmorphism */
+  --badge-color: #f59e0b;       /* color del badge de advertencia */
+}
+
+/* Clase utilitaria opcional para centrar contenido en la página */
+.centrado {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}

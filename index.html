@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratorio Web Components Modernos</title>
+
+  <!-- SEO meta tags -->
+  <meta name="description" content="Mini aplicación de ejemplo que muestra Web Components nativos con Shadow DOM, slots, eventos personalizados y diseño futurista." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Google Fonts – Inter (más legible) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Archivo CSS global – estilos básicos y reset -->
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+  <!--
+    El componente raíz <user-dashboard> actúa como contenedor.
+    Dentro usamos slots para colocar los componentes hijos.
+    El badge de advertencia se coloca en el slot nombrado "advertencia".
+  -->
+  <user-dashboard>
+    <!-- Tarjeta de usuario con atributos y contenido opcional (slot) -->
+    <user-card
+      name="Alonso"
+      role="Profesor"
+      avatar="https://i.pravatar.cc/150?img=3"
+    >
+      <!-- Slot de contenido adicional dentro de user-card (ej. footer) -->
+      <span slot="footer">¡Bienvenido a la clase!</span>
+    </user-card>
+
+    <!-- Simulador de clima -->
+    <weather-time city="Liberia"></weather-time>
+
+    <!-- Badge de advertencia con slot para mensaje personalizado -->
+    <warning-badge slot="advertencia" pulsing>
+      Sesión por expirar
+    </warning-badge>
+  </user-dashboard>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
